@@ -1,0 +1,40 @@
+.contaienr{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.result{
+    background-color: aqua;
+}
+
+.button-container{
+    background-color: blue;
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.first_row{
+    flex-direction: row;
+    width: 25%;
+}
+
+.second_row{
+    flex-direction: row;
+    width: 25%;
+}
+
+.third_row{
+    flex-direction: row;
+    width: 25%;
+}
+
+.fourth_row{
+    flex-direction: row;
+    width: 25%;
+}
+
+.fifth_row{
+    flex-direction: row;
+    width: 25%;
+}
