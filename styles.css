@@ -33,6 +33,7 @@ body{
     text-align: right;
     height: 5vh;
     font-size: 50px;
+    font-family: sans-serif;
     
 }
 
@@ -65,6 +66,23 @@ body{
 
 }
 
+.dot{
+    background-color: white;
+    border-radius: 50%;
+    width: 100%;
+    aspect-ratio: 1/1;;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    font-size: 60px;
+    background-color: var(--dark_liver);
+    border-color: var(--eerie_black);
+    color: white;
+    font-weight: 300;
+
+}
+
 
 .button.right{
     background-color: var(--vivid_gamboge);
@@ -93,6 +111,16 @@ body{
 }
 
 .button:active{
+    filter: brightness(0.95);
+    transform: scale(0.95);
+}
+
+.dot:hover{
+    cursor: pointer;;
+    filter: brightness(0.8);
+}
+
+.dot:active{
     filter: brightness(0.95);
     transform: scale(0.95);
 }
