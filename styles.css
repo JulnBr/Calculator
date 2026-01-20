@@ -1,9 +1,12 @@
 :root{
-    --tea_green: #C9F2C7;
-    --light_green: #ACECA1;
-    --muted_olive: #96BE8C;
-    --sage_green: #629460;
-    --evergreen: #243119;
+    --light_grey: #D4D4D2;
+    --eerie_black: #1C1C1C;
+    --dark_liver: #505050;
+    --vivid_gamboge: #FF9500
+}
+
+body{
+    background-color: var(--eerie_black);
 }
 
 .calculator{
@@ -11,35 +14,85 @@
     max-width: 600px;
     min-height: 100vh;
     margin: auto;
-    padding: 20px;
-    border-radius: 20px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     place-items: center;
     justify-content: center;
-    column-gap: none;
-    row-gap: none;
-    background-color: aqua;
+    background-color: var(--eerie_black);
+    row-gap: 15px;
+    column-gap: 15px;
+    align-content: center;
 }
 
 .result{
     grid-column: span 4;
+    background-color: var(--eerie_black);
+    border-color: none;
+    color: white;
+    width: 100%;
     text-align: right;
+    height: 5vh;
+    font-size: 50px;
+    
 }
 
-.zero{
+
+.button.zero{
     grid-column: span 2;
-    height: 10vh;
-    width: 66%;
-    border-radius: 50px;
+    height: 80%;
+    width: 100%;
+    aspect-ratio: auto;
+    border-radius: 100px;
+    border-color: black;
+    background-color: grey;
+    font-size: 40px;
+    padding: 0;
+    overflow: hidden;
+    color: white;
+    margin: 0;
 }
 
-.button1{
-    background-color: var(--tea_green);
-    border-radius: 50px;
-    width: 25%;
+.button{
+    background-color: white;
+    border-radius: 50%;
+    width: 100%;
+    aspect-ratio: 1/1;;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    font-size: 60px;
+
 }
 
-.button2{
 
+.button.right{
+    background-color: var(--vivid_gamboge);
+    border-color: var(--eerie_black);
+    color: white;
+    font-weight: 300;
+}
+
+.button.top{
+    background-color: var(--light_grey);
+    border-color: var(--eerie_black);
+    color: white;
+    font-weight: 300;
+}
+
+.button.rest{
+    background-color: var(--dark_liver);
+    border-color: var(--eerie_black);
+    color: white;
+    font-weight: 300;
+}
+
+.button:hover{
+    cursor: pointer;;
+    filter: brightness(0.8);
+}
+
+.button:active{
+    filter: brightness(0.95);
+    transform: scale(0.95);
 }
